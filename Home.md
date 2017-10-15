@@ -1,5 +1,5 @@
 Bu proje Mehmet Yıldız'ın makelesinden okuyup yazdığım kodlardır.
-Kendisine  bu makelesinnden dolayı bir daha buaradan teşekkür etmek isterim.
+Kendisine  bu makelesinnden dolayı bir daha buradan teşekkür etmek isterim.
 
 Proje Hakkında : Proje kısaca kullanıcının ne zaman, hangi ip ile hangi controller da yani hangi sayfada olduğunu gösteren bir program.
 
